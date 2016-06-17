@@ -14,4 +14,4 @@ Further, each widget placed can be selected to appear - or not - on selected pag
 
 In addition to controlling the context - or placement - of a widget, we can also control other - display - features, as well, by adding specific classes to each widget, like so:
 
-https://snag.gy/oqRd2S.jpg
+![Widget Classes](https://snag.gy/oqRd2S.jpg)
