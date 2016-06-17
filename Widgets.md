@@ -15,3 +15,6 @@ Further, each widget placed can be selected to appear - or not - on selected pag
 In addition to controlling the context - or placement - of a widget, we can also control other - display - features, as well, by adding specific classes to each widget, like so:
 
 ![Widget Classes](https://snag.gy/oqRd2S.jpg)
+
+As seen in the screenshot above, classes should be added without commas. Also, as seen above, there are 3 classes that are available for use with widgets: `callout`; `hide-title`; and `no-top-border` (although, it is doubtful that these would ever all be used together.
+
