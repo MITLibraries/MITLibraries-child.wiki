@@ -22,3 +22,6 @@ The `callout` class is used for the following effect:
 
 ![Callout Widget](https://snag.gy/dRLrfM.jpg)
 
+The `hide-title` and `no-top-border` classes, usually used together, are typically added to widgets that hold buttons, like so (the `no-top-border` class would be added, like in the screenshot below, if the button widget was the topmost widget in the sidebar):
+
+![Button Widget](https://snag.gy/mBOfio.jpg)
