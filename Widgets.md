@@ -10,3 +10,5 @@ Widgets in the **Main Sidebar** are available for use on all Child templates; an
 
 Further, each widget placed can be selected to appear - or not - on selected pages or posts, like so:
 
+![Widget Context](https://snag.gy/xw9tLS.jpg)
+
