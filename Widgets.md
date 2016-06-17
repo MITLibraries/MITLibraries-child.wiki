@@ -5,3 +5,8 @@ Below is a list of instructions to ensure the proper function and display of wid
 To begin with, the Child theme allows for widgets to be placed into 2 distinct widget areas: the standard **Main Sidebar** area and the **Below Content Widget Area**.
 
 ![Widget Area](https://snag.gy/FAQ6pE.jpg)
+
+Widgets in the **Main Sidebar** are available for use on all Child templates; and as the instructions in the WP Admin area note (as seen in the screenshot above), to use widgets in the **Below Content Widget Area**, either the **Front Page** or **Widgetized Page** templates must be selected.
+
+Further, each widget placed can be selected to appear - or not - on selected pages or posts, like so:
+
