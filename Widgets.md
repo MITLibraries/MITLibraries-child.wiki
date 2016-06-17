@@ -22,6 +22,12 @@ The `callout` class is used for the following effect:
 
 ![Callout Widget](https://snag.gy/dRLrfM.jpg)
 
-The `hide-title` and `no-top-border` classes, usually used together, are typically added to widgets that hold buttons, like so (the `no-top-border` class would be added, like in the screenshot below, if the button widget was the topmost widget in the sidebar):
+The `hide-title` and `no-top-border` classes, usually used together, are typically added to widgets that hold buttons (the `no-top-border` class would be added, as seen in the screenshot below, if the button widget was the topmost widget in the sidebar):
 
 ![Button Widget](https://snag.gy/mBOfio.jpg)
+
+By way of explanation, each widget is given a name - a title - in the WP Admin area, but in cases - like the button - where the name of the widget is not intended to be seen by the site visitor, the `hide-title` class should be added.
+
+As far as adding buttons to widgets goes, the following syntax should be used:
+
+![Widget Button HTML](https://snag.gy/VvwADa.jpg)
