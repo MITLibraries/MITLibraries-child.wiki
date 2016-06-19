@@ -41,3 +41,6 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 ### Adding **social media icons** to widgets
 
+![Social Media Widget](https://snag.gy/p3ymFN.jpg)
+
+
