@@ -43,7 +43,11 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 ![Social Media Widget](https://snag.gy/p3ymFN.jpg)
 
-Social media icons can be added to widgets like in the screenshot below:
+Social media icons can be added to widgets using the syntax seen in the screenshot below:
 
 ![Adding Social Media to Widgets](https://snag.gy/FDd3lM.jpg)
+
+In addition the 4th css class mentioned in the previous section must be added, as well: `connect-widget`.
+
+There are currently 7 social media icons available for use with widgets, and they can be added using the following classes (to each individual `span` element as seen in the screenshot above): `twitter-connect`, `fb-connect`, `email-connect`, `instagram-connect`, `youtube-connect`, `pinterest-connect` and `google-plus-connect`.
 
