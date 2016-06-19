@@ -12,6 +12,11 @@ Further, each widget placed can be selected to appear - or not - on selected pag
 
 ![Widget Context](https://snag.gy/xw9tLS.jpg)
 
+
+***
+
+### Adding **css classes** to widgets
+
 In addition to controlling the context - or placement - of a widget, we can also control other - display - features, as well, by adding specific classes to each widget, like so:
 
 ![Widget Classes](https://snag.gy/oqRd2S.jpg)
@@ -34,5 +39,5 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 ***
 
-Adding **social media icons** to widgets
+### Adding **social media icons** to widgets
 
