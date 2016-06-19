@@ -32,5 +32,7 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 ![Widget Button HTML](https://snag.gy/Bok6JO.jpg)  
 
+***
+
 Adding **social media icons** to widgets
 
