@@ -45,6 +45,5 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 Social media icons can be added to widgets like in the screenshot below:
 
-![Adding Social Media to Widgets](https://snag.gy/McvpLi.jpg)
-
+![Adding Social Media to Widgets](https://snag.gy/FDd3lM.jpg)
 
