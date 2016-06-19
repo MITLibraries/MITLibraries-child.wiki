@@ -4,11 +4,25 @@ This page will explain the purpose of each template and where and when it should
 
 The most basic template, which can be used in most instances is the **Standard Child** template.
 
-Most pages that hold basic content can - and do - use this template; in fact an audit of all Child sites will reveal that the majority of all pages use the **Standard Child** template.
+Most pages that hold basic - static - content can - and do - use this template; in fact an audit of all Child sites will reveal that the majority of all pages use the **Standard Child** template.
 
 The screenshot below is of the homepage of the Curation and Preservation Services site, which uses the **Standard Child** template.
 
 ![Standard Child Template](https://snag.gy/dGcBw0.jpg)
 
+
+***
+
+
 Another template which can be used across all sites - when necessary - is the **Full Width** template.
+
+As the name implies, this template is to be used when the content is meant to span the entire width of a page and no sidebars are needed (this is an admittedly rare instance).
+
+
+***
+
+
+So far, so good, basic - static - content can be handle for the most part by either the **Standard Child** template or - where no sidebars are desired - the **Full Width** template.
+
+
 
