@@ -22,7 +22,14 @@ As the name implies, this template is to be used when the content is meant to sp
 ***
 
 
-So far, so good, basic - static - content can be handle for the most part by either the **Standard Child** template or - where no sidebars are desired - the **Full Width** template.
+So far, so good: basic - static - content can be handled for the most part by either the **Standard Child** template or - where no sidebars are needed - the **Full Width** template.
+
+But what happens when sites need to mix static content - in the form of pages - with dynamic content - in the form of posts?
+
+Or what if you need to add widgets to the bottom of a page and not just to its sidebars?
+
+For such purposes we have created a couple of templates.
+
 
 
 
