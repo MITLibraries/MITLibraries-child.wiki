@@ -21,7 +21,7 @@ In addition to controlling the context - or placement - of a widget, we can also
 
 ![Widget Classes](https://snag.gy/oqRd2S.jpg)
 
-As seen in the screenshot above, classes should be added without commas. There are 4 classes that are available for use with widgets (3 of which will be discussed here, the 4th in the next section): `callout`; `hide-title`; and `no-top-border` (although, it is doubtful that these would ever all be used together).
+As seen in the screenshot above, classes should be added without commas. There are 6 classes that are available for use with widgets (3 of which will be discussed here, the remainder in the following sections): `callout`; `hide-title`; and `no-top-border` (although, it is doubtful that these would ever all be used together).
 
 The `callout` class is used for the following effect:
 
