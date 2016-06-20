@@ -2,6 +2,11 @@ In addition to the page templates inherited from the Parent theme, The Child the
 
 This page will explain the purpose of each template and where and when it should be used.
 
+
+***
+
+### Standard Child template
+
 The most basic template, which can be used in most instances is the **Standard Child** template.
 
 Most pages that hold basic - static - content can - and do - use this template; in fact an audit of all Child sites will reveal that the majority of all pages use the **Standard Child** template.
@@ -12,6 +17,8 @@ The screenshot below is of the homepage of the Curation and Preservation Service
 
 
 ***
+
+### Full Width template
 
 
 Another template which can be used across all sites - when necessary - is the **Full Width** template.
@@ -29,6 +36,10 @@ But what happens when sites need to mix static content - in the form of pages - 
 Or what if you need to add widgets to the bottom of a page and not just to its sidebars?
 
 For such purposes we have created a couple of templates.
+
+### Front Page template
+
+The **Front Page** template allows
 
 
 
