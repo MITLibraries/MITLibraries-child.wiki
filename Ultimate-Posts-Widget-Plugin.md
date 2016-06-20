@@ -1,0 +1,1 @@
+The Ultimate Posts Widget plugin allows you to customize the display of posts, custom post types and sticky posts. The array of options is so vast that this plugin deserves its own page.
