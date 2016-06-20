@@ -51,6 +51,9 @@ In addition, in order for social media icons to appear properly, a 4th css class
 
 There are currently 7 social media icons available for use with widgets, and they can be added using the following classes (to each individual `span` element as seen in the screenshot above): `twitter-connect`, `fb-connect`, `email-connect`, `instagram-connect`, `youtube-connect`, `pinterest-connect` and `google-plus-connect`.
 
+While our links (and social media icons) are usually styled blue #338bc5, we have created a separate css class of to achieve the following look if need be:
+
+![AKDC Social Media Widget](https://snag.gy/R91Wjt.jpg)
 
 ***
 
