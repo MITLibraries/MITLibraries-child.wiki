@@ -39,7 +39,7 @@ For such purposes we have created a couple of templates.
 
 ### Front Page template
 
-The **Front Page** template allows you to add sticky posts to the top section of the page, seen below as (**A**); regular content, seen below as (**B**); and then a separate widget below the content area as (**C**); along with standard sidebars, seen below as (**D**):
+The **Front Page** template allows you to add sticky posts to the top section of the page, seen below as (**A**); regular content, seen below as (**B**); and then a separate widget below the content area as (**C**); along with standard main sidebar widgets, seen below as (**D**):
 
 ![Front Page Template](https://snag.gy/Vx0j4h.jpg)
 
