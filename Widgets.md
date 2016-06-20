@@ -55,6 +55,10 @@ While our links (and social media icons) are usually styled blue #338bc5, we hav
 
 ![AKDC Social Media Widget](https://snag.gy/R91Wjt.jpg)
 
+The syntax in the widget itself must also be changed as seen here:
+
+![AKDC Social Media Syntax](https://snag.gy/yQKpMY.jpg)
+
 ***
 
 
