@@ -47,7 +47,17 @@ Social media icons can be added to widgets using the syntax seen in the screensh
 
 ![Adding Social Media to Widgets](https://snag.gy/FDd3lM.jpg)
 
-In addition, in order for social media icons to appear properly, the 4th css class mentioned in the previous section must be added, as well: `connect-widget`.
+In addition, in order for social media icons to appear properly, a 4th css class is available must be added, as well: `connect-widget`.
 
 There are currently 7 social media icons available for use with widgets, and they can be added using the following classes (to each individual `span` element as seen in the screenshot above): `twitter-connect`, `fb-connect`, `email-connect`, `instagram-connect`, `youtube-connect`, `pinterest-connect` and `google-plus-connect`.
+
+
+***
+
+
+### The staff widget
+
+Information about staff can be created like in the screenshot below by adding the syntax seen in the 2nd screenshot, as well as adding a css class of `staff-widget`.
+
+![Staff Widget](https://snag.gy/8OFm2g.jpg)
 
