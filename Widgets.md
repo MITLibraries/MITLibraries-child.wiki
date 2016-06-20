@@ -33,7 +33,7 @@ The `hide-title` and `no-top-border` classes, usually used together, are typical
 
 By way of explanation, each widget is given a name - a title - in the WP Admin area, but in cases - like the button - where the name of the widget is not intended to be seen by the site visitor, the `hide-title` class should be added.
 
-As far as adding buttons to widgets goes, the following syntax should be used:
+As far as adding buttons to widgets goes, the following syntax should be used (inside a **Text Widget**):
 
 ![Widget Button HTML](https://snag.gy/Bok6JO.jpg)  
 
@@ -43,7 +43,7 @@ As far as adding buttons to widgets goes, the following syntax should be used:
 
 ![Social Media Widget](https://snag.gy/p3ymFN.jpg)
 
-Social media icons can be added to widgets using the syntax seen in the screenshot below:
+Social media icons can be added to widgets using the syntax seen in the screenshot below (inside a **Text Widget**):
 
 ![Adding Social Media to Widgets](https://snag.gy/FDd3lM.jpg)
 
@@ -57,7 +57,7 @@ There are currently 7 social media icons available for use with widgets, and the
 
 ### The staff widget
 
-Information about staff can be created like in the screenshot below by adding the syntax seen in the 2nd screenshot, as well as adding a css class of `staff-widget`.
+Information about staff can be created like in the screenshot below by adding the syntax seen in the 2nd screenshot, as well as adding a css class of `staff-widget` (inside a **Text Widget**).
 
 ![Staff Widget](https://snag.gy/8OFm2g.jpg)
 
