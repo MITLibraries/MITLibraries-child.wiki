@@ -70,3 +70,5 @@ Information about staff can be created like in the screenshot below by adding th
 ![Staff Widget](https://snag.gy/8OFm2g.jpg)
 
 ![Staff Widget Syntax](https://snag.gy/n3QU5q.jpg)
+
+[Go to Ultimate Posts Widget plugin](/)
