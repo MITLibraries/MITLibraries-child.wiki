@@ -71,4 +71,4 @@ Information about staff can be created like in the screenshot below by adding th
 
 ![Staff Widget Syntax](https://snag.gy/n3QU5q.jpg)
 
-[Go to Ultimate Posts Widget plugin](/)
+[Go to Ultimate Posts Widget plugin](/MITLibraries/MITLibraries-child/wiki/Ultimate-Posts-Widget-Plugin)
