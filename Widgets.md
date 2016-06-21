@@ -82,7 +82,7 @@ Obviously, this is suboptimal. Ideally, each widget's placement could easily be 
 
 For this purpose, we have 2 plugins to do the job (1 of which will eventually be removed and whose contents and settings will be transferred to the other).
 
-Currently, the 5 established Child sites mentioned on the first page of this wiki all use the Widget Context plugin. 
+Currently, the 5 established Child sites mentioned on the first page of this wiki all use the **Widget Context** plugin. 
 
 As an example of placing the widget seen in the screenshot below on 3 specific pages of the website, only, we will explain the process in the 2nd screenshot:
 
