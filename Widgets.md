@@ -76,6 +76,9 @@ Information about staff can be created like in the screenshot below by adding th
 
 ### Controlling where widgets appear
 
+Typically, once a widget is added to a site's sidebar, it appears everywhere: on every page and post (provided the page template allows for it).
+
+Obviously, this is suboptimal. Ideally, each widget's placement could easily be controlled so that it would only appear on the page and in the position of your choosing, without resorting to CSS trickery.
 
 ***
 
