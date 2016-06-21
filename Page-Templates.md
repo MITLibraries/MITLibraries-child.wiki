@@ -48,6 +48,6 @@ The **Front Page** template allows you to add sticky posts to the top section of
 
 ### Widgetized Page template
 
-The **Widgetized Page** template offers identical functionality/display as the **Front Page** template _except_ for the ability to add sticky posts to the top section of the page. In the screenshot below, regular content is added in section (**A**); and then a separate widget area can be added to the **Bottom Widget Area** as seen in (**B*); along with standard main sidebar widgets, seen below as (**C**):
+The **Widgetized Page** template offers identical functionality/display as the **Front Page** template _except_ for the ability to add sticky posts to the top section of the page. In the screenshot below, regular content is added in section (**A**); and then a separate widget area can be added to the **Bottom Widget Area** as seen in (**B**); along with standard main sidebar widgets, seen below as (**C**):
 
 ![WIdgetized Page Template](https://snag.gy/Ep8NRz.jpg)
