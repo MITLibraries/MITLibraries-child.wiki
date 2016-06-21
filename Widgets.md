@@ -86,6 +86,8 @@ Currently, the 5 established Child sites mentioned on the first page of this wik
 
 As an example of placing the widget seen in the screenshot below on 3 specific pages of the website, only, we will explain the process in the 2nd screenshot:
 
+![Example Widget](https://snag.gy/7U6Xmc.jpg)
+
 ![Widget Context Plugin](https://snag.gy/TiegtA.jpg)
 
 
