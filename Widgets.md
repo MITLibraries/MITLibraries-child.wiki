@@ -74,6 +74,12 @@ Information about staff can be created like in the screenshot below by adding th
 
 ***
 
+### Controlling where widgets appear
+
+
+***
+
+
 ### The Ultimate Posts Widget
 
 
