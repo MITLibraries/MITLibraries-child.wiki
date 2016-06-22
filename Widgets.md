@@ -84,7 +84,7 @@ For this purpose, we have 2 plugins to do the job (1 of which will eventually be
 
 Currently, the 5 established Child sites mentioned on the first page of this wiki all use the **Widget Context** plugin. 
 
-As an example of placing the widget seen in the screenshot below on 3 specific pages of the website, only, we will explain the process in the 2nd screenshot:
+To illustrate how to use each plugin to accomplish the same goal, let's try and place the widget in the screenshot below on 3 pages:
 
 ![Example Widget](https://snag.gy/7U6Xmc.jpg)
 
