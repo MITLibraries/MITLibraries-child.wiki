@@ -82,9 +82,9 @@ Obviously, this is suboptimal. Ideally, each widget's placement could easily be 
 
 For this purpose, we have 2 plugins to do the job (1 of which will eventually be removed and whose contents and settings will be transferred to the other).
 
-Currently, the 5 established Child sites mentioned on the first page of this wiki all use the **Widget Context** plugin. Eventually, these 5 sites will migrate to the **Display Widget** plugin, which the newer sites, already use.
+Currently, the 5 established Child sites mentioned on the first page of this wiki all use the **Widget Context** plugin. Eventually, these 5 sites will migrate to the **Display Widget** plugin, which the newer sites already use.
 
-To illustrate how to use each plugin to accomplish the same goal (and why we favour one over the other), let's try and place the widget in the screenshot below on 3 pages:
+To illustrate how to use each plugin to accomplish the same goal (and why we favour one over the other), let's try and place the widget in the screenshot below on 3 specific pages:
 
 ![Example Widget](https://snag.gy/7U6Xmc.jpg)
 
