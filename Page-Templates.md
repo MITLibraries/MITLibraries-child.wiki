@@ -13,7 +13,7 @@ Most pages that hold basic - static - content can - and do - use this template; 
 
 The screenshot below is of the homepage of the Curation and Preservation Services site, which uses the **Standard Child** template.
 
-Section (**A**) allows for standard content creation in the WordPress Text Editor and section (**B**) shows the standard sidebar area populated by whichever widgets are created.
+Section (**A**) shows standard content created in the WordPress Text Editor and section (**B**) shows the standard sidebar area populated by whichever widgets are created.
 
 ![Standard Child Template ](https://snag.gy/tG7xYz.jpg)
 
