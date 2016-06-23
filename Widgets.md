@@ -92,14 +92,13 @@ To illustrate how to use each plugin to accomplish the same goal (and why we fav
 
 ![Widget Context Plugin](https://snag.gy/TiegtA.jpg)
 
-![Dropdown Extended WC Plugin](https://snag.gy/3lNbyA.jpg)
+![Section C Extended Above](https://snag.gy/tKTNn0.jpg)
 
 ### Display Widget plugin
 
 ![Display Widget Plugin](https://snag.gy/B6IWvA.jpg)
 
-![Dropdown Extended DW Plugin](https://snag.gy/p5bv4C.jpg)
-
+![Section D Extended Above](https://snag.gy/YmWDF1.jpg)
 
 
 ***
