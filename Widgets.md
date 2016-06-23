@@ -90,6 +90,8 @@ To illustrate how to use each plugin to accomplish the same goal (and why we fav
 
 ![Widget Context Plugin](https://snag.gy/TiegtA.jpg)
 
+![Display Widget Plugin](https://snag.gy/B6IWvA.jpg)
+
 
 
 ***
