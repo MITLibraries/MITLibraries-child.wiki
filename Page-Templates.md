@@ -70,7 +70,7 @@ As the name suggests, this template is for use on the home page of the Exhibits 
 
 ### Exhibits | Current, Upcoming & Past template
 
-This template organizes all **Exhibits** custom-post-types by date: **upcoming**, **current**, and **past**, as seen in the screenshot below as sections (**A**), (**B**) and (**C**), respectively. Section (D) is populated by standard main sidebar widgets:
+This template organizes all **Exhibits** custom-post-types by date: **upcoming**, **current**, and **past**, as seen in the screenshot below as sections (**A**), (**B**) and (**C**), respectively. Section (**D**) is populated by standard main sidebar widgets:
 
 ![Exhibits Feed Template](https://snag.gy/V62w3o.jpg)
 
