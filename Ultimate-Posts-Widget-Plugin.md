@@ -24,4 +24,4 @@ From the official Ultimate Posts Widget page here are all the options this plugi
 * Change excerpt length (in words)
 * Order by date, title, number of comments, random or a custom field
 
-As can be gleaned from this list, this widget is powerful but requires a bit of training to use properly.
+As can be gleaned from this list, this widget is powerful but can be tricky to setup, properly.
