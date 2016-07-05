@@ -1,6 +1,6 @@
 The Ultimate Posts Widget plugin allows you to customize the display of posts, custom post types and sticky posts. The array of options is so vast that this plugin deserves its own page.
 
-From the official Ultimate Posts Widget page here are all the options:
+From the official Ultimate Posts Widget page here are all the options this plugin provides:
 * Filter by categories
 * Filter by current category
 * Filter by tags
@@ -23,3 +23,5 @@ From the official Ultimate Posts Widget page here are all the options:
 * Add widget title link
 * Change excerpt length (in words)
 * Order by date, title, number of comments, random or a custom field
+
+As can be gleaned from this list, this widget is powerful but requires a bit of training to use properly.
