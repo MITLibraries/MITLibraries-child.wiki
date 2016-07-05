@@ -59,3 +59,19 @@ The **Widgetized Page** template offers identical functionality/display as the *
 
 The final 2 page templates that are available for use with Child sites are both actually intended for the Exhibits site, only.
 
+### Exhibits | Home Page template
+
+As the name suggests, this template is for use on the home page of the Exhibits site. In the screenshot below, section (**A**) is automatically populated by any custom-post-types, Exhibits or Events, that are made sticky. And section (**B**) is populated by standard main sidebar widgets:
+
+![Exhibits Home Page](https://snag.gy/j09Z8h.jpg)
+
+
+***
+
+### Exhibits | Current, Upcoming & Past template
+
+This template organizes all **Exhibits** custom-post-types by date: **upcoming**, **current**, and **past**, as seen in the screenshot below as sections (**A**), (**B**) and (**C**), respectively. Section (D) is populated by standard main sidebar widgets:
+
+![Exhibits Feed Template](https://snag.gy/V62w3o.jpg)
+
+
