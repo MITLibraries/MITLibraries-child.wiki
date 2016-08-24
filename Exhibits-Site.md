@@ -22,3 +22,6 @@ This filter is set via a menu widget that is created as seen in the screenshot b
 
 ![Adding Links to Exhibits Filter](https://cloud.githubusercontent.com/assets/1832277/17906832/f416830c-6946-11e6-8d37-4d31910ad17c.png)
 
+And the menu widget is set as follows, where the menu that was created in the screenshot above is selected in the dropdown:
+
+![Location Filter Widget](https://snag.gy/29NiCx.jpg)
