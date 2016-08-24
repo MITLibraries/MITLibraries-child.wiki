@@ -13,3 +13,12 @@ As seen in the screenshot below, we see the list of Exhibit CPTs and the corresp
 The Exhibits page uses the **Exhibits | Current, Upcoming & Past** template and is a feed that is automatically populated by all Exhibits CPTs according to date.
 
 ![Exhibits Page Feed](https://snag.gy/GT6Hl3.jpg)
+
+In addition to the above page, there is also a category page each for both the **Maihaugen Gallery** and **Rotch Library** which uses an identical layout to display their respective _exhibits_. These can be accessed via the filter in the sidebar:
+
+![Exhibits Filter](https://snag.gy/2OXCma.jpg)
+
+This filter is set via a menu widget that is created as seen in the screenshot below:
+
+![Adding Links to Exhibits Filter](https://cloud.githubusercontent.com/assets/1832277/17906832/f416830c-6946-11e6-8d37-4d31910ad17c.png)
+
