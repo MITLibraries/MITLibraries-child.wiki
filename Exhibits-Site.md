@@ -9,3 +9,7 @@ The **Home** page uses the **Exhibits | Home Page** template and is populated by
 As seen in the screenshot below, we see the list of Exhibit CPTs and the corresponding posts above selected as sticky.
 
 ![Exhibit Posts](https://snag.gy/Z3URYd.jpg)
+
+The Exhibits page uses the **Exhibits | Current, Upcoming & Past** template and is a feed that is automatically populated by all Exhibits CPTs according to date.
+
+![Exhibits Feed Page](https://snag.gy/7i4Hfy.jpg)
