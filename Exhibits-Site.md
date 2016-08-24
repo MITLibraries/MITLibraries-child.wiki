@@ -6,6 +6,6 @@ The **Home** page uses the **Exhibits | Home Page** template and is populated by
 
 ![Exhibits Home Page](https://snag.gy/kRtalE.jpg)
 
-As seen in the screenshot below, we see the list of Exhibit CPTs and the corresponding posts selected as sticky.
+As seen in the screenshot below, we see the list of Exhibit CPTs and the corresponding posts above selected as sticky.
 
 ![Exhibit Posts](https://snag.gy/Z3URYd.jpg)
