@@ -12,4 +12,4 @@ As seen in the screenshot below, we see the list of Exhibit CPTs and the corresp
 
 The Exhibits page uses the **Exhibits | Current, Upcoming & Past** template and is a feed that is automatically populated by all Exhibits CPTs according to date.
 
-![Exhibits Page Feed](https://snag.gy/bkWXyY.jpg)
+![Exhibits Page Feed](https://snag.gy/GT6Hl3.jpg)
