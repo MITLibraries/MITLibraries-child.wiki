@@ -26,6 +26,8 @@ And the menu widget is set as follows, where the menu that was created in the sc
 
 ![Location Filter Widget](https://snag.gy/29NiCx.jpg)
 
-Lastly, let's look at creating an exhibit post:
+Lastly, let's look how to create an exhibit post:
 
 ![Add Exhibit Post](https://cloud.githubusercontent.com/assets/1832277/17981824/4fd86b8c-6ad3-11e6-8e78-36f81a7a70f8.png)
+
+Most of steps (**A**) - (**H**) above are pretty obvious and self-explanatory, but it is important to note that besides adding the title and content, steps (**A**) and (**B**); a _starting_ and _end_ date to the exhibit is also required, steps (**D**) and (**E**); an image, step (**F**), of exactly 432px x 300px is needed; and also very important is step (**H**): although _not_ required by the interface, a _category_ of either **Maihaugen Gallery** or **Rotch Library** _must_ be selected in order for the exhibit to post correctly.
