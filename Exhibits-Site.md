@@ -28,4 +28,4 @@ And the menu widget is set as follows, where the menu that was created in the sc
 
 Lastly, let's look at creating an exhibit post:
 
-![Add Exhibit Post](https://cloud.githubusercontent.com/assets/1832277/17981591/52ec7242-6ad2-11e6-9f09-6e9b414f6329.png)
+![Add Exhibit Post](https://cloud.githubusercontent.com/assets/1832277/17981824/4fd86b8c-6ad3-11e6-8e78-36f81a7a70f8.png)
