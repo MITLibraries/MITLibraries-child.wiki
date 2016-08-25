@@ -25,3 +25,7 @@ This filter is set via a menu widget that is created as seen in the screenshot b
 And the menu widget is set as follows, where the menu that was created in the screenshot above is selected in the dropdown:
 
 ![Location Filter Widget](https://snag.gy/29NiCx.jpg)
+
+Lastly, let's look at creating an exhibit post:
+
+![Add Exhibit Post](https://cloud.githubusercontent.com/assets/1832277/17981591/52ec7242-6ad2-11e6-9f09-6e9b414f6329.png)
