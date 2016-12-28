@@ -1,6 +1,6 @@
-Welcome to the MITLibraries-child wiki!
+Welcome to the MITLibraries-child theme wiki! This basic, reusable theme is used by several sites on the MIT Libraries domain. 
 
-Currently, this theme is used by several sites on the MIT Libraries domain. The current sites: 
+The current sites: 
 
 * https://libraries.mit.edu/giving/ 
 
@@ -21,4 +21,6 @@ Currently, this theme is used by several sites on the MIT Libraries domain. The 
 * https://libraries.mit.edu/pomeroy/ 
 
 * https://libraries.mit.edu/exhibits/ 
+
+* https://libraries.mit.edu/2016-election-posters/
 
