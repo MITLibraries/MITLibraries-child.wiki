@@ -14,3 +14,4 @@ The current sites:
 * https://libraries.mit.edu/exhibits/ 
 * https://libraries.mit.edu/2016-election-posters/
 
+Usage and editing docs can be found on the UX wiki.
